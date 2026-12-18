@@ -1,0 +1,78 @@
+THE OBSIDIAN PROTOCOL — ORISON KEEP
+Final Client Briefing | Desiree Fuentes | CIT 140
+
+Slide 1 — Introduction
+
+Hello, my name is Desiree Fuentes, and I am currently taking CIT 140, Introduction to Systems Analysis and Design, with Dr. Malik Stalbert
+
+For my final project, I will be presenting The Obsidian Protocol, a proposed system design for Orison Keep.
+
+Throughout this presentation, I will explain the challenges within the archive's current request process, why I selected my proposed solution, the safeguards I incorporated into my design, and my findings from the design reviews.
+
+I will also discuss how staff can prepare for a potential transition and provide my final recommendation to Iona Venn and the Archive Council.
+
+Slide 2 — The Archive Problem
+
+The main issue at Orison Keep is not necessarily how requests are received, but how they are handled afterward.
+
+Currently, staff rely on paper slips and a shared spreadsheet. Requests can be sent out before the reference code and destination are verified. When information is missing or incorrect, staff have to spend additional time locating requests or asking for clarification.
+
+When developing my design, I considered two approaches. The first was improving the existing spreadsheet, and the second was introducing a small request interface.
+
+I chose the second approach because it provides a more structured process while improving accountability and communication between staff. However, it would require implementation, training and ongoing support.
+
+Slide 3 — Final System Design
+
+To address these concerns, I developed a prototype consisting of six screens that represent the different stages of an archive request.
+
+The process begins with the desk clerk entering the request information. Before the request can move forward, the clerk checks the required fields and verifies the reference against the existing directory.
+
+If something is incorrect or missing, the request is sent for clarification instead of being dispatched. Once the information is corrected, the clerk can recheck the request without losing its original history.
+
+After validation, the request is assigned to a runner and delivered to the appropriate keeper, who then acknowledges receipt.
+
+I also considered privacy and accessibility by limiting what each role can see, providing written instructions and documenting how keyboard navigation should work.
+
+The purpose of this design is to make every stage of the request easier to follow and establish who is responsible for each action.
+
+Slide 4 — Safeguards and Actual Findings
+
+While reviewing my design, I identified four potential risks involving incorrect routing, requester privacy, missing delivery acknowledgments and service interruptions.
+
+To address these risks, I introduced four corresponding safeguards.
+
+One safeguard I want to highlight is K-01, the validation gate, because it directly addresses the archive's original problem.
+
+During my AT-02 design review, I examined request Q-242, which contained an unknown reference code and a missing destination.
+
+The prototype showed that the request would be directed to clarification rather than being marked ready for dispatch.
+
+I then reviewed the corrected request through AT-03. The design showed that staff could preserve the original information, document the correction and recheck the request before continuing.
+
+These findings supported my decision to retain the validation gate. However, these were design-level reviews, meaning they demonstrate what the proposed interface documents, not how implemented software performs in a live environment.
+
+Slide 5 — Transition and Staff Preparation
+
+Before introducing this design into the archive's daily operations, I believe staff should have an opportunity to become familiar with the proposed workflow.
+
+I would recommend starting with one complete request, allowing the desk clerk, runner and keeper to practise their individual responsibilities.
+
+Staff should then practise an incomplete request so they understand how to handle corrections and preserve request history.
+
+It is also important to prepare for situations where something goes wrong. For example, if a keeper does not acknowledge delivery, staff should pause further dispatch and compare their records before sending the request again.
+
+Additional checks involving privacy permissions, keyboard navigation and system recovery should also be completed before moving forward with a trial.
+
+Slide 6 — Recommendation and Next Decision
+
+Based on my design and review findings, I recommend continuing with the proposed request interface and preparing for a limited, supervised trial.
+
+Although the design addresses the six client requirements, there are still operational checks that need to be completed before it can be considered ready for wider use.
+
+As the systems analyst, my responsibility is to identify the problem, develop a suitable solution, evaluate potential risks and provide a recommendation.
+
+Iona Venn would review the findings and remaining concerns, while the Archive Council would make the final decision regarding authorization.
+
+Ultimately, the goal of The Obsidian Protocol is to create a more organized, accountable and reliable request process while protecting requester information and maintaining service continuity.
+
+Thank you for your time and consideration.
